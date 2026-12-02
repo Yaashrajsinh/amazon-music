@@ -1,0 +1,48 @@
+﻿D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\break.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\chatEditModifiedFile.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\chatUserActionRequired.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\clear.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\codeActionApplied.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\codeActionTriggered.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\diffLineDeleted.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\diffLineInserted.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\diffLineModified.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\editsKept.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\editsUndone.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\error.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\foldedAreas.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\format.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\nextEditSuggestion.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\progress.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\quickFixes.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\requestSent.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\responseReceived1.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\responseReceived2.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\responseReceived3.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\responseReceived4.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\save.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\success.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\taskCompleted.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\taskFailed.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\terminalBell.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\terminalCommandSucceeded.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\voiceRecordingStarted.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\voiceRecordingStopped.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\platform\accessibilitySignal\browser\media\warning.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\daniel_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\de_marc_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\es-ES_maria_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\fr_david_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\it_eva_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\ja_aruha_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\kevin_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\ko_jiyon_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\maya_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\pt-BR_gil_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\victoria_neutral.mp3
+D:\Microsoft VS Code\df53daabb1\resources\app\out\vs\workbench\contrib\agentsVoice\browser\media\zh_wuzhi_neutral.mp3
+D:\xammp\htdocs\amazon music\music\GEETA_RABARI___Diva_Ni_Divete__દીવા_ની_દીવેટે_____New_Gujarati_Song_2020@GeetaBenRabariOfficial(48k).mp3
+D:\xammp\htdocs\amazon music\music\HANUMAN_CHALISA_SUPER_FAST___Hanuman_Chalisa___श्री_हनुमान_चालीसा(48k).mp3
+D:\xammp\htdocs\amazon music\music\Lila_Pila_Tara_Neja_Farke___Kajal_Budheliya___Darshan_Budheliya___New_Ramdevpir_Song_2026(48k).mp3
+D:\xammp\htdocs\amazon music\music\Thakar_Kare_Ae_Thik___Aghori_Muzik___New_Krishna_song_2024___Janmashtami_Songs_2024(48k).mp3
+D:\xammp\htdocs\amazon music\music\Tulsishyam___Udaybhai_Dhadhal(48k).mp3
